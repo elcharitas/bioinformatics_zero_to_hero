@@ -11,7 +11,7 @@ Learning Objectives:
 # 1. Input and Output Operations
 # Demonstrates how to take user input and print output
 # Example: Getting user input for a DNA sequence
-print("Enter a DNA sequence:")
+print("Please enter a DNA sequence:")
 dna_sequence = input()  # User inputs a DNA sequence
 print(f"You entered: {dna_sequence}")
 

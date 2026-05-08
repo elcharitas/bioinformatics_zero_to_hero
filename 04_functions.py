@@ -42,7 +42,7 @@ def greet_with_default(name="User"):
     Returns:
         None
     """
-    print(f"Hello, {name}! How are you today?")
+    print(f"Hello, {name}! Welcome to Python")
 
 
 # Calling the function with and without arguments

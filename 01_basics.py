@@ -15,8 +15,8 @@ Key Concepts Covered:
 # 1. Variables and Basic Data Types
 # Integer and Float Examples
 # Demonstrates how integers and floats work in Python
-age = 25  # Integer representing a person’s age
-height = 5.9  # Float representing a person’s height in feet
+age = 21  # Integer representing a person’s age
+height = 6.1  # Float representing a person’s height in feet
 print(f"Age: {age}, Type: {type(age)}")
 print(f"Height: {height}, Type: {type(height)}")
 
